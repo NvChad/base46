@@ -1,10 +1,7 @@
 local colors = require("base46").get_theme_tb "base_30"
 
-require("notify").setup({
-  background_colour = colors.black,
-})
-
 return {
+  NotifyBackground = { bg = colors.black },
   NotifyERRORBorder = { fg = colors.red },
   NotifyERRORIcon = { fg = colors.red },
   NotifyERRORTitle = { fg = colors.red },
