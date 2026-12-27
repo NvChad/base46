@@ -1,7 +1,7 @@
 local colors = require("base46").get_theme_tb "base_30"
 local mix_col = require("base46.colors").mix
 
-local highligths = {
+local highlights = {
   TinyInlineDiagnosticVirtualTextArrow = { fg = colors.white, bg = colors.black },
 
   TinyInlineDiagnosticVirtualTextError = { fg = colors.red, bg = mix_col(colors.red, colors.black, 75) },
@@ -15,4 +15,4 @@ local highligths = {
   TinyInlineInvDiagnosticVirtualTextHint = { fg = mix_col(colors.purple, colors.black, 75), bg = colors.black },
 }
 
-return highligths
+return highlights

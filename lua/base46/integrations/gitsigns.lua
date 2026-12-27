@@ -1,6 +1,6 @@
 local colors = require("base46").get_theme_tb "base_30"
 
-local highligths = {
+local highlights = {
   GitSignsAdd = { fg = colors.green },
   GitSignsChange = { fg = colors.blue },
   GitSignsDelete = { fg = colors.red },
@@ -12,4 +12,4 @@ local highligths = {
   GitSignsCurrentLineBlame = { fg = colors.grey_fg },
 }
 
-return highligths
+return highlights

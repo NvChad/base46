@@ -1,6 +1,6 @@
 local colors = require("base46").get_theme_tb "base_30"
 
-local highligths = {
+local highlights = {
   NeotestPassed = { fg = colors.green },
   NeotestRunning = { fg = colors.yellow },
   NeotestFailed = { fg = colors.red },
@@ -19,4 +19,4 @@ local highligths = {
   NeotestTarget = { fg = colors.blue },
 }
 
-return highligths
+return highlights

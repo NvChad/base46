@@ -1,6 +1,6 @@
 local colors = require("base46").get_theme_tb "base_30"
 
-local highligths = {
+local highlights = {
 
   BlinkPairsOrange = { fg = colors.orange },
   BlinkPairsPurple = { fg = colors.purple },
@@ -16,4 +16,4 @@ local highligths = {
 
 }
 
-return highligths
+return highlights

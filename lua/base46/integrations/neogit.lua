@@ -1,7 +1,7 @@
 local colors = require("base46").get_theme_tb "base_30"
 local mix = require("base46.colors").mix
 
-local highligths = {
+local highlights = {
   NeogitGraphAuthor = { fg = colors.orange },
   NeogitGraphRed = { fg = colors.red },
   NeogitGraphWhite = { fg = colors.white },
@@ -75,4 +75,4 @@ local highligths = {
   NeogitFloatHeaderHighlight = { bg = colors.black2, fg = colors.cyan, bold = true },
 }
 
-return highligths
+return highlights
